@@ -6,7 +6,7 @@ services:
       - "8000:8000"
     environment:
       - DATABASE_URL=postgresql+asyncpg://postgres:postgres@db:5432/ecommerce_dev
-      - SECRET_KEY=dev-secret-key-change-in-prod
+      - SECRET_KEY=abc123xyz789securekeyforfastapi2026
       - DEBUG=true
     depends_on:
       db:
